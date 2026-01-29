@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="top-header-only">
+    <div class="top-bar-container">
+
+        <div class="logo-and-title">
+            <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+            <div class="title-group">
+                <h1 class="app-title">What's For Dinner</h1>
+                <p class="app-tagline">Your daily meal inspiration</p>
+            </div>
+        </div>
+
+        <div class="right-icons">
+            <span class="icon"><i class="fa-solid fa-bookmark"></i></span>
+            <span class="icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+            <span class="icon"><i class="fa-solid fa-gear"></i></span>
+            <div class="img-box">
+                <img src="images/avatar-3.jpg" alt="person">
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<div id="recipe-box">
+
+    <div class="left-column">
+         <div class="recipe-image-container" id="recipe-image-container">
+    
+         </div>
+        <div class="rating-box" id="ratingBox">
+            <span><i class=" fa-star" style="color: #FFD43B;"></i></span>
+            <span id="rating-star"></span>
+            <span id="ratingText"></span>
+        </div>
+
+
+          <div class="info-bar">
+
+        <div class="info-item icon-prep">
+            <span><i class="fa-regular fa-clock"></i></span>
+             <span class="info-label">Prep Time</span>
+            <span class="info-time" id="prepTime"></span>
+           
+        </div>
+
+        <div class="info-item icon-cook">
+            <span class="info-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+            <span class="info-label">Cook Time</span>
+            <span class="info-time" id="cookTime"></span>
+            
+        </div>
+
+        <div class="info-item icon-servings">
+            <span class="info-icon"><i class="fa-solid fa-user-group"></i></span>
+            <span class="info-label">Servings</span>
+            <span class="info-time" id="servings"></span>
+            
+        </div>
+
+    </div>
+    </div>
+
+   
+  
+
+    <div class="right-column">
+        <span id="difficultyTag"></span>
+        <span id="typeTag"></span>
+        <h2 id="recipeTitle"></h2>
+        <p id="recipeDescription"></p>
+            
+       
+        <p id="timeWarning">
+            ⏰ Extended Preparation Time: This recipe requires more than 45 minutes to prepare. Plan accordingly!
+        </p>
+      <div class="tabs">
+    <span id="ingredients" class="tab active"  onclick="openTab('ingredients')">Ingredients</span>
+    <span id="instructions" class="tab" onclick="openTab('instructions')">Instructions</span>
+    <span id="nutrition" class="tab"  onclick="openTab('nutrition')">Nutrition</span>
+    <span id="tips" class="tab" onclick="openTab('tips')">Chef’s Tips</span>
+</div>
+<div id="ingredientsContent" class="tab-content active">
+</div>
+<div id="instructionsContent" class="tab-content">   
+</div>
+<div id="nutritionContent" class="tab-content">
+</div>
+
+<div id="tipsContent" class="tab-content">
+</div>
+
+        <div class="button-container">
+            <button id="btn" onclick="displayRandomMeal()">
+
+                <span><i class="fa-solid fa-arrows-rotate"></i></span>
+                Try Another Recipe
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
